@@ -15,6 +15,6 @@ Angular dev setup in Window 10 SOP
 7. Verify angular installation by creating a new project:
 * **ng new hello-world**
 8. Verify installation by running new project in web server:
-* **ng serve --port 4200**
-9. When webpack sever finish compile, open the localhost in browser:
+* **ng serve --port 4200 -o**
+9. When webpack sever finish compile, it will open the project file in browser at: 
 * **http://localhost:4200**
